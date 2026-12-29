@@ -1,3 +1,2 @@
 1 ram
 2 sita
-3 laxman
